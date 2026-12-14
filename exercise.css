@@ -83,24 +83,22 @@ body {
 }
 
 .btn {
-  width: 250px;
-  height: 20px;         
+  width: 290px;
+  height: 45px;
   margin-left: 1px;
-  margin-top: 15px;  
-  display: flex;              
-  align-items: center;       
-  justify-content: center;   
-  gap: 10px;                  
-  padding: 10px 22px 10px 15px;
-  border: none;
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
   border-radius: 8px;
-  background-color: #166b56; 
-  color: #ffffff;            
+  background-color: #166b56;
+  color: #ffffff;
   font-size: 15px;
   font-weight: 300;
-  line-height: 1;             
+  line-height: 1;
 }
 
 .text5 {
-    text-align: center;
+  text-align: center;
 }
