@@ -1,0 +1,13 @@
+@media screen and (min-width: 481px) {
+  #title01 {
+    color: yellow;
+  }
+}
+
+@media screen and (min-width: 769px) {
+  #title01 {
+    color: blue;
+  }
+}
+
+
