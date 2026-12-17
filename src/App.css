@@ -1,0 +1,11 @@
+.hero-banner {
+  background-position: center 42%;
+  background-size: cover;
+}
+
+.hero-banner::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, rgb(55 36 126 / 78%), rgb(31 86 135 / 58%));
+  content: '';
+}
